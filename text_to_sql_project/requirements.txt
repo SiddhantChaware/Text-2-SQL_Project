@@ -1,0 +1,11 @@
+streamlit
+torch
+transformers
+google-genai
+python-dotenv
+pandas
+openpyxl
+networkx
+matplotlib
+nltk
+sqlparse

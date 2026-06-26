@@ -1,0 +1,11 @@
+# Ignore virtual environments
+venv/
+env/
+__pycache__/
+
+# Ignore large model weights
+*.bin
+*.pt
+*.pth
+*.h5
+*.zip

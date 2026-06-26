@@ -1,0 +1,26 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large data files — download separately (Spider dataset)
+data/
+database/
+
+# Trained model files — too large for GitHub
+saved_models/
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.mp4
+*.zip
+*.xlsx
+spider_autotrain_*.jsonl
+processed_spider.json
+spider_database_schemas.xlsx
